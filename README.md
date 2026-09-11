@@ -56,10 +56,3 @@ passion  : REST APIs · Role-based Systems · Git Workflows
 ![AWS](https://img.shields.io/badge/AWS_(EC2,S3,IAM)-BA7517?style=flat-square&logo=amazonaws&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker_Basics-185FA5?style=flat-square&logo=docker&logoColor=white)
 ![CI/CD](https://img.shields.io/badge/CI%2FCD_Concepts-534AB7?style=flat-square)
-
-**Certifications**
-
-![MERN](https://img.shields.io/badge/MERN_Stack-Udemy-7F77DD?style=flat-square&logo=udemy&logoColor=white)
-![AWS Cert](https://img.shields.io/badge/AWS-Udemy-BA7517?style=flat-square&logo=udemy&logoColor=white)
-
----
