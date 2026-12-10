@@ -51,7 +51,7 @@ passion  : REST APIs · Role-based Systems · Git Workflows
 ![Postman](https://img.shields.io/badge/Postman-D85A30?style=flat-square&logo=postman&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Google_Colab-BA7517?style=flat-square&logo=googlecolab&logoColor=white)
 
-**Cloud & DevOps *(Learning)***
+**Cloud & DevOps**
 
 ![AWS](https://img.shields.io/badge/AWS_(EC2,S3,IAM)-BA7517?style=flat-square&logo=amazonaws&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker_Basics-185FA5?style=flat-square&logo=docker&logoColor=white)
