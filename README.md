@@ -1,7 +1,7 @@
 <!-- Header -->
 ## `▶ SHREYA K`
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&pause=1000&color=7F77DD&center=true&vCenter=true&width=600&lines=CS+Postgrad+%7C+MERN+Stack+Dev;REST+APIs+%7C+Firebase+%7C+React.js;Building+Clean%2C+Scalable+Web+Apps)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&pause=1000&color=7F77DD&center=true&vCenter=true&width=600&lines=CS+Postgrad+%7C+Full+Stack+Dev;REST+APIs+%7C+Firebase+%7C+React.js;Building+Clean%2C+Scalable+Web+Apps)](https://git.io/typing-svg)
 
 [![Email](https://img.shields.io/badge/EMAIL-shreyaupadhya.sku%40gmail.com-7F77DD?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shreyaupadhya.sku@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-378ADD?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shreya-k-96886929a)
